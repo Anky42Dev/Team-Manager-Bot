@@ -4,3 +4,13 @@ __pycache__/
 *.db
 .env
 .idea/
+
+# Local secrets and generated data
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
